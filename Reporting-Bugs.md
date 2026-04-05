@@ -5,7 +5,7 @@ Thank you for helping test vTFMS! Bug reports are the most valuable thing you ca
 ## Before Reporting
 
 - Check your version number in the footer bar or **Help → About**
-- Make sure you're running the latest release from the [Releases page](https://github.com/Virtual-Traffic-Situation-Display/vtsd/releases)
+- Make sure you're running the latest release — use **Help → Check for Updates** or visit the [Releases page](https://github.com/Virtual-Traffic-Situation-Display/vtsd/releases)
 - Check the [Known Limitations](Known-Limitations) page to see if your issue is already listed
 - Search the [existing issues](https://github.com/Virtual-Traffic-Situation-Display/vtsd/issues) to avoid duplicates
 
