@@ -13,17 +13,16 @@ It provides a real-time radar view of VATSIM traffic with aviation data overlays
 - [Reporting Bugs](Reporting-Bugs) — How to help us improve
 
 ## Download
-
+ 
 Head to the [Releases page](https://github.com/Virtual-Traffic-Situation-Display/vtsd/releases) and download the appropriate file for your platform:
-
-| Platform | File | Install method |
+ 
+| Platform | Recommended | Alternative |
 |---|---|---|
-| Windows (64-bit) | `vTFMS-win-x64-Setup.exe` | Run the installer |
-| Linux (64-bit) | `vTFMS-linux-x64.zip` | Extract and run |
-| macOS (Intel) | `vTFMS-osx-x64.zip` | Extract and run |
-| macOS (Apple Silicon) | `vTFMS-osx-arm64.zip` | Extract and run |
-
-Windows users with vTFMS already installed will receive automatic update notifications within the app.
+| **Windows** | [`vTFMS-win-Setup.exe`](https://github.com/Virtual-Traffic-Situation-Display/vtsd/releases/latest) — Installer with automatic updates | `vTFMS-win-Portable.zip` — No install required, no auto-updates |
+| **macOS** | [`vTFMS-osx-Setup.pkg`](https://github.com/Virtual-Traffic-Situation-Display/vtsd/releases/latest) — macOS installer | `vTFMS-osx-Portable.zip` — Extract and run |
+| **Linux** | [`vTFMS.AppImage`](https://github.com/Virtual-Traffic-Situation-Display/vtsd/releases/latest) — Single-file portable executable | |
+ 
+> **Note:** The release page also contains Velopack metadata files (`.nupkg`, `RELEASES`, `assets.*.json`, `releases.*.json`). These are used internally for automatic updates — you do not need to download them.
 
 ## Community
 
