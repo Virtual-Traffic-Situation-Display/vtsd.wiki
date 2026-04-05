@@ -8,19 +8,22 @@ It provides a real-time radar view of VATSIM traffic with aviation data overlays
 
 - [Getting Started](Getting-Started) — Download and run vTFMS
 - [Features](Features) — What vTFMS can do
+- [Keyboard Shortcuts](Keyboard-Shortcuts) — Quick reference for all shortcuts
 - [Known Limitations](Known-Limitations) — What's not ready yet
 - [Reporting Bugs](Reporting-Bugs) — How to help us improve
 
 ## Download
 
-Head to the [Releases page](https://github.com/Virtual-Traffic-Situation-Display/vtsd/releases) and download the zip for your platform:
+Head to the [Releases page](https://github.com/Virtual-Traffic-Situation-Display/vtsd/releases) and download the appropriate file for your platform:
 
-| File | Platform |
-|------|----------|
-| `vTFMS-win-x64.zip` | Windows (64-bit) |
-| `vTFMS-linux-x64.zip` | Linux (64-bit) |
-| `vTFMS-osx-x64.zip` | macOS (Intel) |
-| `vTFMS-osx-arm64.zip` | macOS (Apple Silicon) |
+| Platform | File | Install method |
+|---|---|---|
+| Windows (64-bit) | `vTFMS-win-x64-Setup.exe` | Run the installer |
+| Linux (64-bit) | `vTFMS-linux-x64.zip` | Extract and run |
+| macOS (Intel) | `vTFMS-osx-x64.zip` | Extract and run |
+| macOS (Apple Silicon) | `vTFMS-osx-arm64.zip` | Extract and run |
+
+Windows users with vTFMS already installed will receive automatic update notifications within the app.
 
 ## Community
 
